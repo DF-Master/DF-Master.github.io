@@ -1,480 +1,392 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>沙</title>
-  
-  
-  <link href="http://yidajiang.top/atom.xml" rel="self"/>
-  
-  <link href="http://yidajiang.top/"/>
-  <updated>2026-04-08T05:42:10.535Z</updated>
-  <id>http://yidajiang.top/</id>
-  
   <author>
     <name>Yida Jiang</name>
-    
   </author>
-  
   <generator uri="https://hexo.io/">Hexo</generator>
-  
+  <id>http://yidajiang.top/</id>
+  <link href="http://yidajiang.top/" rel="alternate"/>
+  <link href="http://yidajiang.top/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Yida Jiang</rights>
+  <title>沙</title>
+  <updated>2026-12-30T02:35:21.051Z</updated>
   <entry>
-    <title>夯爆了：此生必环千岛湖</title>
-    <link href="http://yidajiang.top/2026/04/08/2026QIANDAO/"/>
-    <id>http://yidajiang.top/2026/04/08/2026QIANDAO/</id>
-    <published>2026-04-07T16:00:00.000Z</published>
-    <updated>2026-04-08T05:42:10.535Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;乱花渐欲迷人眼，浅草才能没马蹄。最爱湖东行不足，绿杨阴里白沙堤。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026QIANDAO/2026QIANDAO00.jpg&quot; alt=&quot;清明节，是江南最美的时节&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>年余随感：站在三十岁的门槛上</title>
-    <link href="http://yidajiang.top/2026/03/09/2026CHINESENEWYEAR/"/>
-    <id>http://yidajiang.top/2026/03/09/2026CHINESENEWYEAR/</id>
-    <published>2026-03-08T16:00:00.000Z</published>
-    <updated>2026-03-09T06:03:06.779Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;似此星辰非昨夜，为谁风露立中宵。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026CHINESENEWYEAR/2026CHINESENEWYEAR00.jpg&quot; alt=&quot;而立之年，方感人生苦短&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>妖精之森：初见昆明</title>
-    <link href="http://yidajiang.top/2026/03/05/2026KUNMING/"/>
-    <id>http://yidajiang.top/2026/03/05/2026KUNMING/</id>
-    <published>2026-03-04T16:00:00.000Z</published>
-    <updated>2026-03-05T04:03:54.611Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;行到水穷处，坐看云起时。偶然值林叟，谈笑无还期。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026KUNMING/2026KUNMING00.jpg&quot; alt=&quot;花都春城，偏安幸福的生灵们&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2025年终总结</title>
-    <link href="http://yidajiang.top/2025/12/31/2025Summary/"/>
-    <id>http://yidajiang.top/2025/12/31/2025Summary/</id>
-    <published>2025-12-30T16:00:00.000Z</published>
-    <updated>2025-12-31T04:02:57.483Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;狂歌曾竞夜。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025Summary/2025Summary00.jpg&quot; alt=&quot;蓦然回首，一切都已在雪中&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>生养之校：成为精神浙大人</title>
-    <link href="http://yidajiang.top/2025/11/11/202511ZJU/"/>
-    <id>http://yidajiang.top/2025/11/11/202511ZJU/</id>
-    <published>2025-11-10T16:00:00.000Z</published>
-    <updated>2025-11-11T11:24:43.911Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;正其谊，不谋其利；明其道，不计其功。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202511ZJU/202511ZJU00.jpg&quot; alt=&quot;每次到浙大，总有一种回家的亲切感&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>任驱驰：疾风踏破又一年</title>
-    <link href="http://yidajiang.top/2025/10/23/202510CYCLE/"/>
-    <id>http://yidajiang.top/2025/10/23/202510CYCLE/</id>
-    <published>2025-10-22T16:00:00.000Z</published>
-    <updated>2025-10-23T04:18:35.074Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;刹那即芳华。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202510CYCLE/202510CYCLE00.jpg&quot; alt=&quot;我用自己的力量走了很远，可这个世界依然还是太大&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>山与海：生命之寄予</title>
-    <link href="http://yidajiang.top/2025/08/13/2025JPLIFE/"/>
-    <id>http://yidajiang.top/2025/08/13/2025JPLIFE/</id>
-    <published>2025-08-12T16:00:00.000Z</published>
-    <updated>2025-08-13T02:32:59.099Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;寄蜉蝣于天地，渺沧海之一粟。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025JPLIFE/2025JPLIFE00.jpg&quot; alt=&quot;人间纷纷扰扰，鹿只自顾吃草。&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>食在霓虹：红豆泥乌麦</title>
-    <link href="http://yidajiang.top/2025/07/21/2025JPFOOD/"/>
-    <id>http://yidajiang.top/2025/07/21/2025JPFOOD/</id>
-    <published>2025-07-20T16:00:00.000Z</published>
-    <updated>2025-07-21T01:55:12.712Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;食不厌精，脍不厌细，但不能吃不饱。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025JPFOOD/2025JPFOOD00.jpg&quot; alt=&quot;虽然很精致，但好像又没吃多少；中国人来日本也算是人均大胃王了&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>骑车去日本：~皮皮虾我们走~</title>
-    <link href="http://yidajiang.top/2025/07/15/2025JP/"/>
-    <id>http://yidajiang.top/2025/07/15/2025JP/</id>
-    <published>2025-07-14T16:00:00.000Z</published>
-    <updated>2025-07-15T03:18:19.853Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无禁，用之不竭。 是造物者之无尽藏也，而吾与子之所共适。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025CYCLE/2025CYCLE00.jpg&quot; alt=&quot;皮皮虾（大行P8）, 我们走！&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>东狩津门：单日爆骑天津行</title>
-    <link href="http://yidajiang.top/2025/05/23/202505TIANJ/"/>
-    <id>http://yidajiang.top/2025/05/23/202505TIANJ/</id>
-    <published>2025-05-22T16:00:00.000Z</published>
-    <updated>2025-05-23T04:17:43.539Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;高楼谁与上？长记秋晴望。往事已成空，还如一梦中。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202505/202505TIANJ/202505TIANJ00.jpg&quot; alt=&quot;别问骑多久，就问到没到吧&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>最强大脑：接待兴大教授 Martin Gruebele</title>
-    <link href="http://yidajiang.top/2025/04/22/2025MARTIN/"/>
-    <id>http://yidajiang.top/2025/04/22/2025MARTIN/</id>
-    <published>2025-04-21T16:00:00.000Z</published>
-    <updated>2025-05-23T04:17:43.540Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;拿不到铁人三项冠军的运动员不是好院士！&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202505/2025MARTIN/2025MARTIN00.jpg&quot; alt=&quot;教授白天骑100公里，爬完居庸关，晚上还有余力做两个小时学术报告&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-    <category term="学术" scheme="http://yidajiang.top/tags/%E5%AD%A6%E6%9C%AF/"/>
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>何以为家：漂泊时代的乡愁</title>
-    <link href="http://yidajiang.top/2025/02/25/202502HZ/"/>
-    <id>http://yidajiang.top/2025/02/25/202502HZ/</id>
-    <published>2025-02-24T16:00:00.000Z</published>
-    <updated>2025-02-17T12:57:33.081Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;是非成败转头空。青山依旧在，几度夕阳红。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202502HZ/202502HZ00.JPEG&quot; alt=&quot;一年内办了小学、初中、高中的同学会，听大家逐步走向不同的阶段的人生，琼筵飞花，羽觞醉月，梦醒后却只有愁&quot;&gt;&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2024年终总结</title>
-    <link href="http://yidajiang.top/2025/01/02/2024summary/"/>
-    <id>http://yidajiang.top/2025/01/02/2024summary/</id>
-    <published>2025-01-01T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;一曲新词酒一杯，去年天气旧亭台，夕阳西下几时回。&lt;br&gt;无可奈何花落去，似曾相识燕归来，小园香径独徘徊。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2501/2024summary/2024summary00.jpg&quot; alt=&quot;人生大道何其自由，但更多的选择只是被惯性推着，不断地向前罢了&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="生活" scheme="http://yidajiang.top/categories/%E7%94%9F%E6%B4%BB/"/>
-    
-    
-    <category term="生活" scheme="http://yidajiang.top/tags/%E7%94%9F%E6%B4%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>切线入坑：举起相机这半年</title>
-    <link href="http://yidajiang.top/2024/12/12/202412CAMERA/"/>
-    <id>http://yidajiang.top/2024/12/12/202412CAMERA/</id>
-    <published>2024-12-11T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;佳能，感动常在！&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202412/202412CAMERA/202412CAMERA00.jpg&quot; alt=&quot;师从陈忠祥，就喜欢拍逆天的&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>济州48H：灯火阑珊徒寂寞</title>
-    <link href="http://yidajiang.top/2024/12/03/202412KOREA/"/>
-    <id>http://yidajiang.top/2024/12/03/202412KOREA/</id>
-    <published>2024-12-02T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;漏水半消灯火冷，长空无滓色澄澄。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202412/202412KOREA/202412KOREA00.jpg&quot; alt=&quot;淡季的海，没过了冷淡的风，徒留一些晚秋的薄寒，和单一的颜色&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>无心何妨多插柳：我的故事</title>
-    <link href="http://yidajiang.top/2024/11/24/202411REPORT/"/>
-    <id>http://yidajiang.top/2024/11/24/202411REPORT/</id>
-    <published>2024-11-23T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;h2 id=&quot;引子&quot;&gt;&lt;a href=&quot;#引子&quot; class=&quot;headerlink&quot; title=&quot;引子&quot;&gt;&lt;/a&gt;引子&lt;/h2&gt;&lt;p&gt;孔子在《论语》中说：“吾不試，故藝。”由此可见，孔子被人们认为是“多才多艺”，他却说是无心之得。我想世间万物，无不如此。与其一条路走到黑，有时候也无妨多走走“弯路”，指不定“弯路”，反而更近呢！&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202411/202411REPORT/202411REPORT00.png&quot; alt=&quot;钓鱼，也许钓的并不是鱼&quot;&gt;&lt;/p&gt;
-&lt;hr&gt;</summary>
-    
-    
-    
-    <category term="学术" scheme="http://yidajiang.top/categories/%E5%AD%A6%E6%9C%AF/"/>
-    
-    
-    <category term="学术" scheme="http://yidajiang.top/tags/%E5%AD%A6%E6%9C%AF/"/>
-    
-    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>声声慢：国庆归家杂感</title>
-    <link href="http://yidajiang.top/2024/10/09/202410HZ/"/>
-    <id>http://yidajiang.top/2024/10/09/202410HZ/</id>
-    <published>2024-10-08T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;雁去又将归凉，人聚终是散场。滔滔各自远方，何敢驻足感伤。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202410/202410HZ/202410HZ00.jpg&quot; alt=&quot;回想回家的数日，可能闻着一河桂香，沉眠在女友腿上的午后，才是我最放松的时光&quot;&gt;&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>漫步青岛：大海啊大海</title>
-    <link href="http://yidajiang.top/2024/09/10/202409QDWALK/"/>
-    <id>http://yidajiang.top/2024/09/10/202409QDWALK/</id>
-    <published>2024-09-09T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;🎵🎵🎵大海呀大海🎵🎵🎵就像妈妈一样🎵🎵🎵&lt;br&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202409/202409QDWALK/202409QDWALK00.jpg&quot; alt=&quot;太多的故事，太短的岁月&quot;&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>About Me</title>
-    <link href="http://yidajiang.top/2024/09/10/about/"/>
-    <id>http://yidajiang.top/2024/09/10/about/</id>
-    <published>2024-09-09T16:00:00.000Z</published>
-    <updated>2025-08-13T02:32:59.100Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;你就是你自己的神！&lt;/p&gt;
-&lt;/blockquote&gt;</summary>
-    
-    
-    
-    
+    <author>
+      <name>Yida Jiang</name>
+    </author>
     <category term="about" scheme="http://yidajiang.top/tags/about/"/>
-    
+    <id>http://yidajiang.top/2024/09/10/about/</id>
+    <link href="http://yidajiang.top/2024/09/10/about/"/>
+    <published>2026-12-28T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>你就是你自己的神！</p>
+</blockquote>]]>
+    </summary>
+    <title>About Me</title>
+    <updated>2026-12-30T02:35:21.051Z</updated>
   </entry>
-  
   <entry>
-    <title>東南西北中：泰山之壹</title>
-    <link href="http://yidajiang.top/2024/09/09/202408TAISHAN/"/>
-    <id>http://yidajiang.top/2024/09/09/202408TAISHAN/</id>
-    <published>2024-09-08T16:00:00.000Z</published>
-    <updated>2025-01-13T08:02:29.052Z</updated>
-    
-    
-    <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;🎵🎵🎵敢问路在何方🎵🎵🎵路在脚下🎵🎵🎵&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2024/202408/202408TAISHAN/202408TAISHAN00.JPG&quot; alt=&quot;中华泰山，拿下！&quot;&gt;&lt;/p&gt;</summary>
-    
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
-    
-    
-    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
-    
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/12/12/2026SUMMARY/</id>
+    <link href="http://yidajiang.top/2026/12/12/2026SUMMARY/"/>
+    <published>2026-12-11T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>生活是混沌的坩埚。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026SUMMARY/2026SUMMARY00.jpg" alt="料理，是时间与温度的创作"></p>
+<hr>]]>
+    </summary>
+    <title>2026年终总结</title>
+    <updated>2026-12-12T05:18:16.428Z</updated>
   </entry>
-  
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="学术" scheme="http://yidajiang.top/tags/%E5%AD%A6%E6%9C%AF/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/11/16/2026CNCPAI/</id>
+    <link href="http://yidajiang.top/2026/11/16/2026CNCPAI/"/>
+    <published>2026-11-15T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>灭烛见真火，忘剑得神兵。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026CNCPAI/2026CNCPAI00.jpg" alt="第一次学术演讲，第一次正式登台，第一次面见群英，感受到的却是辉煌中的迷茫"></p>
+<hr>]]>
+    </summary>
+    <title>烛中火：而今方知我是我</title>
+    <updated>2026-11-16T02:58:06.850Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/10/08/2026TJD/</id>
+    <link href="http://yidajiang.top/2026/10/08/2026TJD/"/>
+    <published>2026-10-07T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>饭疏食，饮水，曲肱而枕之，乐亦在其中矣。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026TJD/2026TJD00.jpg" alt="但愿人长久，千里共婵娟"></p>
+<hr>]]>
+    </summary>
+    <title>同居道：长别与久聚</title>
+    <updated>2026-10-08T03:16:32.808Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅游" scheme="http://yidajiang.top/categories/%E6%97%85%E6%B8%B8/"/>
+    <category term="旅游" scheme="http://yidajiang.top/tags/%E6%97%85%E6%B8%B8/"/>
+    <id>http://yidajiang.top/2026/09/11/2026TRUK/</id>
+    <link href="http://yidajiang.top/2026/09/11/2026TRUK/"/>
+    <published>2026-09-10T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<blockquote>
+<p>我们的灵感不是来自天堂，也不是来自看不见的世界，而是直接来自生活。我们的道路是由我们所居住的祖国、我们所属的土耳其民族以及我们从记录了一千零一次灾难和苦难的民族历史中得出的结论所指引的。 ——凯末尔</p>
+</blockquote>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026TURK/2026TURK00.jpg" alt="还贪恋着，你的风情；诱惑着，你的神秘"></p>]]>
+    </summary>
+    <title>异洲见闻：蓝色土耳其风情</title>
+    <updated>2026-09-11T04:24:12.747Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅游" scheme="http://yidajiang.top/categories/%E6%97%85%E6%B8%B8/"/>
+    <category term="旅游" scheme="http://yidajiang.top/tags/%E6%97%85%E6%B8%B8/"/>
+    <id>http://yidajiang.top/2026/09/10/2026BZT/</id>
+    <link href="http://yidajiang.top/2026/09/10/2026BZT/"/>
+    <published>2026-09-09T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>噶人们，我君士坦丁堡了，好不容易旱地行舟进了金角湾，结果君士坦丁十一世根本没有关城门，圣索菲亚大教堂也没有完工，卑鄙的希腊人还把守军都换成了哈基米——我们的罗马，怎么变成了这个样子！</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026BZT/2026BZT00.jpg" alt="基米！您将如闪电般归来……"></p>]]>
+    </summary>
+    <title>漫步君堡：1453与最后的罗马人</title>
+    <updated>2026-11-25T12:05:02.737Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/08/13/2026CRD/</id>
+    <link href="http://yidajiang.top/2026/08/13/2026CRD/"/>
+    <published>2026-08-12T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>成人之美，不成人之恶。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/main/2026/2026CRD/2026CRD00.jpg" alt="青青园中葵，朝露待日晞；问君何所思，问君何所忆"></p>
+<hr>]]>
+    </summary>
+    <title>成人道：同居、打工与生活</title>
+    <updated>2026-08-14T06:46:58.017Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/08/04/202608YDJ/</id>
+    <link href="http://yidajiang.top/2026/08/04/202608YDJ/"/>
+    <published>2026-08-03T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>料理道亦是科研道，胆大心细不逾矩，酸甜苦辣随所欲。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026YDJ/2026YDJ00.jpg" alt="斯是陋室，惟吾饭馨"></p>
+<hr>]]>
+    </summary>
+    <title>火中粟：意达家今天的饭</title>
+    <updated>2026-08-12T05:01:05.029Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/07/21/2026PHD/</id>
+    <link href="http://yidajiang.top/2026/07/21/2026PHD/"/>
+    <published>2026-07-20T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>策我良马，被我轻裘。载驰载驱，聊以忘忧。</p>
+</blockquote>
+<hr>]]>
+    </summary>
+    <title>兵荒马乱：毕业之沙场</title>
+    <updated>2026-07-21T04:39:27.102Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="学术" scheme="http://yidajiang.top/categories/%E5%AD%A6%E6%9C%AF/"/>
+    <category term="学术" scheme="http://yidajiang.top/tags/%E5%AD%A6%E6%9C%AF/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/06/03/2026CNCP/</id>
+    <link href="http://yidajiang.top/2026/06/03/2026CNCP/"/>
+    <published>2026-06-02T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>本文为CNCP（中国计算蛋白质组学）邀稿，回顾五年博士生涯。</p>
+</blockquote>
+<hr>]]>
+    </summary>
+    <title>漫留华表语：我的“青葱”博士生涯</title>
+    <updated>2026-07-02T07:39:27.623Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅游" scheme="http://yidajiang.top/categories/%E6%97%85%E6%B8%B8/"/>
+    <category term="旅游" scheme="http://yidajiang.top/tags/%E6%97%85%E6%B8%B8/"/>
+    <id>http://yidajiang.top/2026/05/25/2026TAIHU/</id>
+    <link href="http://yidajiang.top/2026/05/25/2026TAIHU/"/>
+    <published>2026-05-24T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>相呴以湿，相濡以沫，不如相忘于江湖。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026TAIHU/2026TAIHU00.jpg" alt="太湖，相见欢，别离难"></p>
+<hr>]]>
+    </summary>
+    <title>何相忘：太湖一梦浮生浪</title>
+    <updated>2026-05-25T04:34:45.171Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <id>http://yidajiang.top/2026/04/08/2026QIANDAO/</id>
+    <link href="http://yidajiang.top/2026/04/08/2026QIANDAO/"/>
+    <published>2026-04-07T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>乱花渐欲迷人眼，浅草才能没马蹄。最爱湖东行不足，绿杨阴里白沙堤。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026QIANDAO/2026QIANDAO00.jpg" alt="清明节，是江南最美的时节"></p>
+<hr>]]>
+    </summary>
+    <title>夯爆了：此生必环千岛湖</title>
+    <updated>2026-04-08T05:42:10.535Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2026/03/09/2026CHINESENEWYEAR/</id>
+    <link href="http://yidajiang.top/2026/03/09/2026CHINESENEWYEAR/"/>
+    <published>2026-03-08T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>似此星辰非昨夜，为谁风露立中宵。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026CHINESENEWYEAR/2026CHINESENEWYEAR00.jpg" alt="而立之年，方感人生苦短"></p>
+<hr>]]>
+    </summary>
+    <title>年余随感：站在三十岁的门槛上</title>
+    <updated>2026-12-12T05:18:16.413Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <id>http://yidajiang.top/2026/03/05/2026KUNMING/</id>
+    <link href="http://yidajiang.top/2026/03/05/2026KUNMING/"/>
+    <published>2026-03-04T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>行到水穷处，坐看云起时。偶然值林叟，谈笑无还期。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026KUNMING/2026KUNMING00.jpg" alt="花都春城，偏安幸福的生灵们"></p>
+<hr>]]>
+    </summary>
+    <title>妖精之森：初见昆明</title>
+    <updated>2026-03-05T04:03:54.611Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="杂记" scheme="http://yidajiang.top/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2025/12/31/2025Summary/</id>
+    <link href="http://yidajiang.top/2025/12/31/2025Summary/"/>
+    <published>2025-12-30T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>狂歌曾竞夜。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025Summary/2025Summary00.jpg" alt="蓦然回首，一切都已在雪中"></p>
+<hr>]]>
+    </summary>
+    <title>2025年终总结</title>
+    <updated>2025-12-31T04:02:57.483Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2025/11/11/202511ZJU/</id>
+    <link href="http://yidajiang.top/2025/11/11/202511ZJU/"/>
+    <published>2025-11-10T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>正其谊，不谋其利；明其道，不计其功。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202511ZJU/202511ZJU00.jpg" alt="每次到浙大，总有一种回家的亲切感"></p>
+<hr>]]>
+    </summary>
+    <title>生养之校：成为精神浙大人</title>
+    <updated>2025-11-11T11:24:43.911Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <category term="杂记" scheme="http://yidajiang.top/tags/%E6%9D%82%E8%AE%B0/"/>
+    <id>http://yidajiang.top/2025/10/23/202510CYCLE/</id>
+    <link href="http://yidajiang.top/2025/10/23/202510CYCLE/"/>
+    <published>2025-10-22T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>刹那即芳华。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/202510CYCLE/202510CYCLE00.jpg" alt="我用自己的力量走了很远，可这个世界依然还是太大"></p>
+<hr>]]>
+    </summary>
+    <title>任驱驰：疾风踏破又一年</title>
+    <updated>2025-10-23T04:18:35.074Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <id>http://yidajiang.top/2025/08/13/2025JPLIFE/</id>
+    <link href="http://yidajiang.top/2025/08/13/2025JPLIFE/"/>
+    <published>2025-08-12T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>寄蜉蝣于天地，渺沧海之一粟。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025JPLIFE/2025JPLIFE00.jpg" alt="人间纷纷扰扰，鹿只自顾吃草。"></p>
+<hr>]]>
+    </summary>
+    <title>山与海：生命之寄予</title>
+    <updated>2025-08-13T02:32:59.099Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <id>http://yidajiang.top/2025/07/21/2025JPFOOD/</id>
+    <link href="http://yidajiang.top/2025/07/21/2025JPFOOD/"/>
+    <published>2025-07-20T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>食不厌精，脍不厌细，但不能吃不饱。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025JPFOOD/2025JPFOOD00.jpg" alt="虽然很精致，但好像又没吃多少；中国人来日本也算是人均大胃王了"></p>
+<hr>]]>
+    </summary>
+    <title>食在霓虹：红豆泥乌麦</title>
+    <updated>2025-07-21T01:55:12.712Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Yida Jiang</name>
+    </author>
+    <category term="旅行" scheme="http://yidajiang.top/categories/%E6%97%85%E8%A1%8C/"/>
+    <category term="旅行" scheme="http://yidajiang.top/tags/%E6%97%85%E8%A1%8C/"/>
+    <id>http://yidajiang.top/2025/07/15/2025JP/</id>
+    <link href="http://yidajiang.top/2025/07/15/2025JP/"/>
+    <published>2025-07-14T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p>惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无禁，用之不竭。 是造物者之无尽藏也，而吾与子之所共适。</p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2025/2025JP/2025CYCLE/2025CYCLE00.jpg" alt="皮皮虾（大行P8）, 我们走！"></p>
+<hr>]]>
+    </summary>
+    <title>骑车去日本：~皮皮虾我们走~</title>
+    <updated>2025-07-15T03:18:19.853Z</updated>
+  </entry>
 </feed>
