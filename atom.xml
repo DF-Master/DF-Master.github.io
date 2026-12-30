@@ -9,7 +9,7 @@
   <link href="http://yidajiang.top/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, Yida Jiang</rights>
   <title>沙</title>
-  <updated>2026-12-30T02:35:21.051Z</updated>
+  <updated>2026-12-30T04:07:14.986Z</updated>
   <entry>
     <author>
       <name>Yida Jiang</name>
@@ -21,10 +21,22 @@
     <summary>
       <![CDATA[<blockquote>
 <p>你就是你自己的神！</p>
-</blockquote>]]>
+</blockquote>
+<section class="about-hero">
+  <img src="/img/about/portrait.jpg" alt="江意达 Yida Jiang" width="728" height="1080">
+  <div class="about-hero-copy">
+    <p class="about-name">江意达<span>Yida Jiang, Ph.D.</span></p>
+    <p class="about-role">博雅博士后</p>
+    <p class="about-role-en">Boya Postdoctoral Fellow</p>
+    <p class="about-affil">北京大学化学与分子工程学院 · <a href="https://tanglab.cn">唐淳课题组</a></p>
+    <p class="about-fields">生物物理化学 · 生物医学工程</p>
+    <p class="about-fields-en">Biophysical Chemistry · Biomedical Engineering</p>
+    <p class="about-links"><a href="/2022/01/01/cv/">个人简介</a><span>·</span><a href="/2023/08/10/activity/">活动与兴趣</a><span>·</span><a href="https://github.com/DF-Master/DF-Master/blob/main/CV.md">GitHub CV</a></p>
+  </div>
+</section>]]>
     </summary>
     <title>About Me</title>
-    <updated>2026-12-30T02:35:21.051Z</updated>
+    <updated>2026-12-30T04:07:14.986Z</updated>
   </entry>
   <entry>
     <author>
@@ -95,14 +107,12 @@
     <published>2026-09-10T16:00:00.000Z</published>
     <summary>
       <![CDATA[<blockquote>
-<blockquote>
 <p>我们的灵感不是来自天堂，也不是来自看不见的世界，而是直接来自生活。我们的道路是由我们所居住的祖国、我们所属的土耳其民族以及我们从记录了一千零一次灾难和苦难的民族历史中得出的结论所指引的。 ——凯末尔</p>
-</blockquote>
 </blockquote>
 <p><img src="https://raw.githubusercontent.com/DF-Master/yidapicbed/refs/heads/main/2026/2026TURK/2026TURK00.jpg" alt="还贪恋着，你的风情；诱惑着，你的神秘"></p>]]>
     </summary>
     <title>异洲见闻：蓝色土耳其风情</title>
-    <updated>2026-09-11T04:24:12.747Z</updated>
+    <updated>2026-12-30T04:07:14.986Z</updated>
   </entry>
   <entry>
     <author>

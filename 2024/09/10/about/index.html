@@ -97,8 +97,6 @@
   <blockquote>
 <p>你就是你自己的神！</p>
 </blockquote>
-<span id="more"></span>
-
 <section class="about-hero">
   <img src="/img/about/portrait.jpg" alt="江意达 Yida Jiang" width="728" height="1080">
   <div class="about-hero-copy">
@@ -111,6 +109,8 @@
     <p class="about-links"><a href="/2022/01/01/cv/">个人简介</a><span>·</span><a href="/2023/08/10/activity/">活动与兴趣</a><span>·</span><a target="_blank" rel="noopener" href="https://github.com/DF-Master/DF-Master/blob/main/CV.md">GitHub CV</a></p>
   </div>
 </section>
+
+<span id="more"></span>
 
 <section class="about-section">
   <h2>履历<span>Experience &amp; Education</span></h2>
@@ -511,10 +511,11 @@
       <li>
         
         
-        <span>
-  <span><i class="ri-user-3-fill"></i>访问人数:<span id="busuanzi_value_site_uv"></span></span>
+        <span class="site-stats" id="busuanzi_container_site_uv">
+  <span><i class="ri-user-3-fill"></i>访问人数:<span id="busuanzi_value_site_uv">…</span></span>
   <span class="division">|</span>
-  <span><i class="ri-eye-fill"></i>浏览次数:<span id="busuanzi_value_page_pv"></span></span>
+  <span id="busuanzi_container_page_pv"><i class="ri-eye-fill"></i>浏览次数:<span id="busuanzi_value_page_pv">…</span></span>
+  <span class="site-stats-status" id="site-stats-status"></span>
 </span>
         
       </li>
@@ -589,7 +590,7 @@
       </a>
       
       
-      <a class="nav-item-link" target="_blank" href="/atom.xml" title="RSS Feed">
+      <a class="nav-item-link" href="/feed/" title="RSS Feed">
         <i class="ri-rss-line"></i>
       </a>
       
@@ -774,9 +775,9 @@
 
 <!-- Katex -->
 
-<!-- busuanzi  -->
+<!-- site stats -->
  
-<script src="/js/busuanzi-2.3.pure.min.js"></script>
+<script src="/js/site-stats.js"></script>
  
 <!-- ClickLove -->
 
